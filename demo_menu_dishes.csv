@@ -1,0 +1,42 @@
+dish,description,category,pretend_price_inr,estimated_calories,vegetarian,spice
+Paneer Butter Masala,Creamy paneer gravy with roti and onion salad,Meals,249,760,yes,Medium
+Kadhai Paneer Bowl,"Paneer, peppers, onion masala and jeera rice",Meals,229,690,yes,Medium
+Rajma Chawal,"Homestyle rajma, steamed rice, pickle and onion",Meals,169,590,yes,Mild
+Dal Tadka Thali,"Dal tadka, rice, roti, salad and pickle",Meals,199,680,yes,Mild
+Butter Chicken Rice Bowl,"Butter chicken, jeera rice and laccha onions",Meals,319,880,no,Medium
+Chicken Curry Meal,"Chicken curry with rice, roti and onion salad",Meals,299,840,no,Hot
+Veg Dum Biryani,"Layered basmati rice, vegetables, fried onion and raita",Biryani,239,690,yes,Medium
+Chicken Dum Biryani,"Aromatic basmati rice, chicken, mint and raita",Biryani,329,820,no,Hot
+Egg Biryani,"Masala rice with boiled eggs, salan and raita",Biryani,239,720,no,Medium
+Hyderabadi Paneer Biryani,"Paneer tikka, basmati rice, fried onion and raita",Biryani,279,760,yes,Hot
+Masala Dosa,"Crisp dosa with potato masala, sambar and chutney",South Indian,149,540,yes,Medium
+Ghee Roast Dosa,"Paper roast dosa with ghee, sambar and chutneys",South Indian,179,590,yes,Mild
+Idli Vada Combo,"Soft idlis, crisp vada, sambar and coconut chutney",South Indian,129,430,yes,Mild
+Onion Uttapam,"Thick uttapam with onion, chilli, tomato and chutney",South Indian,159,520,yes,Mild
+Mini Tiffin,"Idli, vada, pongal, kesari, sambar and chutneys",South Indian,199,740,yes,Mild
+Pav Bhaji,"Buttery bhaji, toasted pav, onion and lemon",Chaat,169,620,yes,Medium
+Vada Pav,"Mumbai vada, garlic chutney and fried chilli",Chaat,59,340,yes,Hot
+Gol Gappe,"Crisp puris, teekha pani and masala aloo",Chaat,119,330,yes,Hot
+Dahi Puri,"Crisp puris, dahi, chutneys and sev",Chaat,129,310,yes,Sweet
+Raj Kachori,"Loaded kachori with dahi, chutneys, sprouts and sev",Chaat,159,480,yes,Medium
+Paneer Kathi Roll,Roomali wrap with smoky paneer and mint chutney,Rolls,179,580,yes,Medium
+Chicken Kathi Roll,Egg-layered paratha with chicken and onions,Rolls,229,680,no,Hot
+Soya Chaap Roll,"Smoky chaap, onions, mint chutney and roomali wrap",Rolls,189,590,yes,Medium
+Paneer Shawarma,"Soft pita, grilled paneer, pickles and garlic sauce",Rolls,199,610,yes,Medium
+Paneer Tikka Pizza,"Charred paneer, onion, capsicum and molten cheese",Pizza,349,780,yes,Medium
+Cheese Burst Pizza,"Extra cheese, tomato sauce and oregano",Pizza,299,820,yes,Mild
+Garlic Bread Sticks,Cheesy pull-apart bread with herb butter dip,Pizza,139,450,yes,Mild
+Masala Noodles,"Buttery noodles, vegetables and extra masala",Snacks,99,410,yes,Hot
+Steamed Momos,Eight momos with fiery red chutney,Snacks,169,520,yes,Hot
+Samosa Chutney Duo,Two crisp samosas with mint and imli chutney,Snacks,55,310,yes,Medium
+Aloo Tikki Burger,"Crisp tikki, salad, spicy sauce and masala fries",Snacks,199,610,yes,Medium
+Kadak Cutting Chai,"Adrak, elaichi and full tapri comfort",Chai,39,95,yes,Medium
+Masala Chai Flask,Strong chai for two with ginger and cardamom,Chai,99,210,yes,Medium
+Cold Coffee Frappe,Thick iced coffee with chocolate dust,Beverages,159,310,yes,Sweet
+Oreo Shake,Thick cookie shake with chocolate drizzle,Beverages,179,520,yes,Sweet
+Fresh Lime Soda,"Sweet, salty, chilled and fizzy",Beverages,79,110,yes,Sweet
+Mango Ice Cream,Creamy scoops with mango and pistachio,Desserts,229,640,yes,Sweet
+Chocolate Waffle,"Crisp waffle, chocolate drizzle and vanilla cream",Desserts,219,720,yes,Sweet
+Jalebi Rabri Cup,Hot jalebi pieces with chilled rabri and pistachio,Desserts,149,620,yes,Sweet
+Brownie Sundae,"Warm brownie, vanilla scoop and chocolate sauce",Desserts,239,760,yes,Sweet
+Gulab Jamun Tub,Four hot gulab jamuns with rabri drizzle,Desserts,139,510,yes,Sweet
