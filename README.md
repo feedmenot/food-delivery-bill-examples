@@ -31,3 +31,13 @@ Two new files describe the menu inside the FeedMeNot web demo (try.feedmenot.co.
 **Read this first:** these are not market prices and not lab-measured calories. The prices were set by the FeedMeNot team to look like a typical Indian delivery menu, and the calories are rough estimates written for the app. All restaurants and dishes in the app are made up. No user data is included.
 
 Free to reuse under CC BY 4.0. Please credit FeedMeNot.
+## Update 11 December 2026: craving journal labels and challenges
+
+Two new files list the words the FeedMeNot web demo (try.feedmenot.co.in) shows in its craving journal and challenges. They were copied from the web demo build that was live on 11 December 2026.
+
+| File | What it is |
+|---|---|
+| demo_journal_triggers.csv | The trigger labels in the journal's list (20 rows, one of them "Other") |
+| demo_challenges.csv | The challenge cards (12 rows): title and the instruction shown |
+
+These are design choices by the FeedMeNot team. They are not a validated psychological scale, not research findings and not counts of what people picked. No user data is included. The app has not been clinically tested.
